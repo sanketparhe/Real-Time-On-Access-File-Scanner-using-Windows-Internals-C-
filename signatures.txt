@@ -1,0 +1,3 @@
+virus123
+trojan_test
+bad_code
